@@ -1,0 +1,42 @@
+[
+  {
+    "category": "General",
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is a technology company and internship provider focused on offering real-world experience in AI, software development, cybersecurity, and emerging tech."
+  },
+  {
+    "category": "Internship",
+    "question": "What perks are provided during the internship?",
+    "answer": "Interns receive an Internship Offer Letter, QR-verified Completion Certificate, unique ID certificate, letter of recommendation (based on performance), job/placement support, and resume-building assistance."
+  },
+  {
+    "category": "Internship",
+    "question": "How many tasks do I need to complete for certification?",
+    "answer": "You must complete a minimum of 2 or 3 tasks from your selected domain to be eligible for the internship completion certificate."
+  },
+  {
+    "category": "Submission",
+    "question": "Where should I upload my complete source code?",
+    "answer": "You are required to upload your complete source code to GitHub in a repository named according to the project/task instructions (e.g., CodeAlpha_AI_Tasks)."
+  },
+  {
+    "category": "Submission",
+    "question": "How do I submit my completed task?",
+    "answer": "A submission form will be shared in your respective WhatsApp group. You must submit your completed task only through that official form."
+  },
+  {
+    "category": "Tasks",
+    "question": "What tasks are available in the Artificial Intelligence internship?",
+    "answer": "The AI tasks include: 1) Language Translation Tool, 2) Chatbot for FAQs, 3) Music Generation with AI, and 4) Object Detection and Tracking."
+  },
+  {
+    "category": "Tasks",
+    "question": "Do I need OpenCV for Task 4?",
+    "answer": "Yes, Task 4 (Object Detection and Tracking) uses OpenCV and real-time video processing."
+  },
+  {
+    "category": "AI",
+    "question": "How does this FAQ Chatbot work?",
+    "answer": "This FAQ Chatbot uses NLP preprocessing (tokenization, cleaning) combined with semantic matching (TF-IDF and cosine similarity) or Gemini AI intent matching to find and return the most accurate answer from the FAQ database."
+  }
+]
